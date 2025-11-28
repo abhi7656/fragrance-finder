@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "name": "Dior Sauvage",
+    "brand": "Christian Dior",
+    "price": 140,
+    "gender": "Men",
+    "season": "Summer",
+    "image": "/Screenshots/Dior.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Bleu De Chanel",
+    "brand": "Chanel",
+    "price": 160,
+    "gender": "Men",
+    "season": "Winter",
+    "image": "/Screenshots/blue de chanel.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Versace Eros Flame",
+    "brand": "Versace",
+    "price": 110,
+    "gender": "Men",
+    "season": "Fall",
+    "image": "/Screenshots/versace eros.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Y Eau De Parfum",
+    "brand": "YSL",
+    "price": 135,
+    "gender": "Men",
+    "season": "Spring",
+    "image": "/Screenshots/ysl.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Chanel No. 5",
+    "brand": "Chanel",
+    "price": 180,
+    "gender": "Women",
+    "season": "Winter",
+    "image": "/Screenshots/chanel no. 5.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Good Girl",
+    "brand": "Carolina Herrera",
+    "price": 150,
+    "gender": "Women",
+    "season": "Fall",
+    "image": "/Screenshots/good girl.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Black Opium",
+    "brand": "YSL",
+    "price": 155,
+    "gender": "Women",
+    "season": "Winter",
+    "image": "/Screenshots/black opium.jpg"
+  },
+  {
+    "id": 8,
+    "name": "La Vie Est Belle",
+    "brand": "Lancome",
+    "price": 125,
+    "gender": "Women",
+    "season": "Spring",
+    "image": "/Screenshots/la vle est belle.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Light Blue",
+    "brand": "Dolce & Gabbana",
+    "price": 120,
+    "gender": "Women",
+    "season": "Summer",
+    "image": "/Screenshots/light blue.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Aventus",
+    "brand": "Creed",
+    "price": 450,
+    "gender": "Men",
+    "season": "Summer",
+    "image": "/Screenshots/creed aventus.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Acqua Di Gio",
+    "brand": "Giorgio Armani",
+    "price": 130,
+    "gender": "Men",
+    "season": "Summer",
+    "image": "/Screenshots/Acqa di gio.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Baccarat Rouge 540",
+    "brand": "MFK",
+    "price": 550,
+    "gender": "Unisex",
+    "season": "Winter",
+    "image": "/Screenshots/baccarat rouge 540.jpg"
+  },
+  {
+    "id": 13,
+    "name": "Tom Ford Oud Wood",
+    "brand": "Tom Ford",
+    "price": 260,
+    "gender": "Unisex",
+    "season": "Fall",
+    "image": "/Screenshots/tom ford oud wood.jpg"
+  },
+  {
+    "id": 14,
+    "name": "Burberry Her",
+    "brand": "Burberry",
+    "price": 130,
+    "gender": "Women",
+    "season": "Spring",
+    "image": "/Screenshots/burberry her.jpg"
+  },
+  {
+    "id": 15,
+    "name": "Miss Dior Blooming Bouquet",
+    "brand": "Dior",
+    "price": 140,
+    "gender": "Women",
+    "season": "Summer",
+    "image": "/Screenshots/Miss dior blooming .jpg"
+  },
+  {
+    "id": 16,
+    "name": "Invictus",
+    "brand": "Paco Rabanne",
+    "price": 120,
+    "gender": "Men",
+    "season": "Spring",
+    "image": "./../Screenshots/invictus.jpg"
+  }
+]
